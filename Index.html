@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Presentación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="slider">
+
+  <!-- PRESENTACIÓN INICIAL -->
+  <section class="slide active" style="background-image: url('assets/imagen.png')"></section>
+  <section class="slide" style="background-image: url('assets/imagen1.png')"></section>
+  <section class="slide" style="background-image: url('assets/imagen2.png')"></section>
+  <section class="slide" style="background-image: url('assets/imagen3.png')"></section>
+  <section class="slide" style="background-image: url('assets/imagen4.png')"></section>
+
+  <!-- LOGIN ANIME -->
+  <section class="slide login-slide">
+    <div class="login-box">
+
+      <h2 class="title">Iniciar Sesión</h2>
+
+      <div class="input-group">
+        <input id="user" type="text" required />
+        <label>Usuario</label>
+      </div>
+
+      <div class="input-group">
+        <input id="pass" type="password" required />
+        <label>Contraseña</label>
+      </div>
+
+      <button id="loginBtn">Entrar</button>
+
+    </div>
+  </section>
+
+  <!-- RESULTADO A -->
+  <section id="resultA" class="slide" style="background-image: url('assets/imagen6.png')"></section>
+
+  <!-- RESULTADO B -->
+  <section id="resultB" class="slide" style="background-image: url('assets/imagen5.png')"></section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
